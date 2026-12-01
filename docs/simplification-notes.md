@@ -27,7 +27,11 @@ The archive proves weaker forms of several published theorems for itself. Five s
 
 ## An observation
 
-Taking the trivial character and k = 2j in Proposition B6.30 bounds the logarithm of the order of K_{4j}(Z), away from a fixed finite set of primes, by a polynomial in j. This is the shape of bound Soulé conjectured, and much stronger than the bounds known so far. The window bound is therefore a strong arithmetic result in its own right, and it is the part of the proof that resists shortening.
+Remark B6.30b bounds the product of the primary orders of $K_{4j}(\mathbb Z)$ outside a finite set $B$ depending on the host character $\chi$. Take $\chi$ to be the primitive character of conductor one. Its conductor and order are $f=o=1$, so Definition B6.28 gives $p_K=7$ and $p_1=3$. The class number $h_*$ of $\mathbb Q(\sqrt{-7})$ is one, since the Minkowski bound $2\sqrt7/\pi$ is less than two. Hence $B=\{2,3,7\}$.
+
+For every $j\ge1$, the $2$-, $3$- and $7$-primary subgroups of $K_{4j}(\mathbb Z)$ are trivial. Thus the product in Remark B6.30b is the order of the whole group, and the remark gives $\log |K_{4j}(\mathbb Z)|\le A(1+j)^C$ with constants independent of $j$. [Weibel, *The K-book*, Chapter VI, §10, paragraph before Table 10.1.1](https://sites.math.rutgers.edu/~weibel/Kbook/Kbook.VI.pdf#page=60)
+
+This is the shape of bound Soulé conjectured, and much stronger than the bounds known so far. The window bound is therefore a strong arithmetic result in its own right, and it is the part of the proof that resists shortening.
 
 ---
 
@@ -43,4 +47,8 @@ Taking the trivial character and k = 2j in Proposition B6.30 bounds the logarith
 
 **还不确定的**：用定号酉群的 Siegel–Weil 正性代替不定号 Shimura 簇上的余体积界，缺整像余体积的上界；第五部分用行列式代替斜率滤过，全部嵌入上的误差预算没有核实。
 
-**一个观察**：命题 B6.30 取平凡特征和 k = 2j，可以推出 K_{4j}(Z) 的阶（除去固定有限个素数）的对数不超过 j 的多项式。这正是 Soulé 猜想的形状，比已知的界强得多。窗口界本身就是一个很强的算术结果，也是这个证明里最难缩短的部分。
+**一个观察**　注 B6.30b 给出了 $K_{4j}(\mathbb Z)$ 在有限素数集 $B$ 之外各素数主分量的阶之积的上界，$B$ 由参数 $\chi$ 决定。取导子为 $1$ 的本原特征作为 $\chi$，它的导子和阶都是 $1$。定义 B6.28 给出 $p_K=7$、$p_1=3$。又因闵可夫斯基界 $2\sqrt7/\pi<2$，$\mathbb Q(\sqrt{-7})$ 的类数 $h_*=1$。所以 $B=\{2,3,7\}$。
+
+对每个 $j\ge1$，$K_{4j}(\mathbb Z)$ 的 $2$、$3$、$7$ 主分量都是平凡群。注 B6.30b 中的乘积因此等于整个群的阶，得到 $\log |K_{4j}(\mathbb Z)|\le A(1+j)^C$，其中 $A,C$ 与 $j$ 无关。[Weibel，《The K-book》第 VI 章第 10 节，表 10.1.1 前的段落](https://sites.math.rutgers.edu/~weibel/Kbook/Kbook.VI.pdf#page=60)
+
+这正是 Soulé 猜想的形状，比已知的界强得多。窗口界本身就是一个很强的算术结果，也是这个证明里最难缩短的部分。
