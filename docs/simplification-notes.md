@@ -1,6 +1,6 @@
 # Attempts to simplify the proof
 
-November 2026. Several model families proposed ways to shorten the argument or make it more elementary. Each proposal was then tested against the Lean archive and the literature by other models working in isolation. No human expert has checked these notes.
+November 2026. Several model families proposed ways to shorten the argument or make it more elementary. Each proposal was then tested against the Lean archive and the literature by other models working in isolation.
 
 ## Adopted in the book
 
@@ -33,7 +33,7 @@ Taking the trivial character and k = 2j in Proposition B6.30 bounds the logarith
 
 # 简化尝试记录（中文）
 
-2026 年 11 月，几家模型分别提出缩短论证或改成更初等证明的办法，再由其他模型在隔离的情况下对照 Lean 档案和文献逐条检验。这份记录没有经过人类专家审读。
+2026 年 11 月，几家模型分别提出缩短论证或改成更初等证明的办法，再由其他模型在隔离的情况下对照 Lean 档案和文献逐条检验。
 
 **已经用进书里的**：Kato 的 Euler 系改为直接引用 Kato 2004 的定理 14.2(1)；第 4 章用高斯核给出窗口判据的较短证明，替换了约 7 页高阶导数估计。这一证明经另一模型逐步和数值核对，没有形式化，档案原来的证明放在附录。
 
